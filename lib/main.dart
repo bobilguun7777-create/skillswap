@@ -50,7 +50,7 @@ class _StarterHomePageState extends State<StarterHomePage> {
                   const _TopBar(),
                   const SizedBox(height: 48),
                   const Text(
-                    'Таны шинэ санаа\nэндээс эхэлнэ.',
+                    'Your next idea\nstarts here.',
                     style: TextStyle(
                       color: Color(0xFF182230),
                       fontSize: 36,
@@ -61,7 +61,7 @@ class _StarterHomePageState extends State<StarterHomePage> {
                   ),
                   const SizedBox(height: 14),
                   const Text(
-                    'Flutter болон Dart ашиглан бүтээсэн анхны апп.\nОдоо Chrome дээр ажиллаж байна.',
+                    'Your first app built with Flutter and Dart.\nNow running in Chrome.',
                     style: TextStyle(
                       color: Color(0xFF667085),
                       fontSize: 15,
@@ -78,7 +78,7 @@ class _StarterHomePageState extends State<StarterHomePage> {
                       onPressed: () => setState(() => _tapCount++),
                       icon: const Icon(Icons.rocket_launch_rounded, size: 19),
                       label: const Text(
-                        'Эхлүүлж үзэх',
+                        'Get started',
                         style: TextStyle(fontWeight: FontWeight.w700),
                       ),
                       style: FilledButton.styleFrom(
@@ -151,7 +151,7 @@ class _TopBar extends StatelessWidget {
               Icon(Icons.circle, color: Color(0xFF12B76A), size: 8),
               SizedBox(width: 7),
               Text(
-                'Бэлэн',
+                'Ready',
                 style: TextStyle(
                   color: Color(0xFF475467),
                   fontSize: 12,
@@ -209,7 +209,7 @@ class _WelcomeCard extends StatelessWidget {
           ),
           const SizedBox(height: 24),
           const Text(
-            'Сайн уу! 👋',
+            'Hello there! 👋',
             style: TextStyle(
               color: Colors.white,
               fontSize: 23,
@@ -218,7 +218,7 @@ class _WelcomeCard extends StatelessWidget {
           ),
           const SizedBox(height: 7),
           const Text(
-            'Таны хөгжүүлэлтийн орчин амжилттай\nажиллаж эхэллээ.',
+            'Your development setup is\nup and running.',
             style: TextStyle(
               color: Color(0xFFE9E4FF),
               fontSize: 14,
@@ -233,7 +233,7 @@ class _WelcomeCard extends StatelessWidget {
               borderRadius: BorderRadius.circular(12),
             ),
             child: Text(
-              'Товшилтын тоо  ·  $tapCount',
+              'Tap count  ·  $tapCount',
               style: const TextStyle(
                 color: Colors.white,
                 fontSize: 12,
