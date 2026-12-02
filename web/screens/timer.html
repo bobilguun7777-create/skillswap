@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#ffdfe1", "on-surface": "#201b15", "on-error": "#ffffff", "surface-container-highest": "#ede0d7", "background": "#fff8f4", "surface-container": "#f8ece2", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "surface-container-low": "#fef1e7", "surface-tint": "#ad2d48", "on-surface-variant": "#584143", "on-primary-fixed-variant": "#8c1132", "error": "#ba1a1a", "secondary-container": "#fda99c", "on-tertiary-container": "#ffe0d2", "on-primary-fixed": "#400010", "tertiary-fixed-dim": "#ffb68f", "tertiary-container": "#945836", "on-secondary-container": "#783b33", "secondary-fixed": "#ffdad5", "outline-variant": "#dfbfc1", "primary-container": "#b93650", "primary": "#981c3a", "surface": "#fff8f4", "on-tertiary-fixed": "#331200", "on-primary": "#ffffff", "tertiary-fixed": "#ffdbca", "secondary": "#8e4c43", "primary-fixed-dim": "#ffb2ba", "on-error-container": "#93000a", "tertiary": "#774121", "secondary-fixed-dim": "#ffb4a9", "on-secondary-fixed-variant": "#71352d", "inverse-on-surface": "#fbeee5", "surface-container-high": "#f3e6dc", "surface-bright": "#fff8f4", "error-container": "#ffdad6", "on-background": "#201b15", "inverse-primary": "#ffb2ba", "surface-dim": "#e4d8ce", "on-secondary-fixed": "#390b07", "inverse-surface": "#362f29", "surface-variant": "#ede0d7", "on-tertiary": "#ffffff", "primary-fixed": "#ffd9dc", "outline": "#8b7072", "on-tertiary-fixed-variant": "#6d3919" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "gutter": "0.75rem", "space-md": "0.875rem", "space-sm": "0.5rem", "margin": "1rem", "space-lg": "1.25rem", "space-xl": "1.75rem" }, fontFamily: { "headline-md": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "hud-counter": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"] }, fontSize: { "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "hud-counter": ["15px", { "lineHeight": "18px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col" style="font-family: &quot;Comic Sans MS&quot;, &quot;Comic Sans&quot;, cursive, sans-serif !important;"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(113,53,45,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest shadow-[0_2px_8px_rgba(113,53,45,0.06)] shrink-0"><span class="flex items-center justify-center w-5 h-5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">Lv</span><span class="font-hud-counter text-hud-counter text-on-surface">7</span></div><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest shadow-[0_2px_8px_rgba(113,53,45,0.06)] shrink-0"><span class="text-[15px] leading-none">🥖</span><span class="font-hud-counter text-hud-counter text-secondary">1,420</span></div><div class="flex items-center gap-1 px-space-sm py-1 rounded-full bg-secondary-fixed shadow-[0_2px_8px_rgba(113,53,45,0.06)] shrink-0"><span class="material-symbols-outlined text-[16px] text-primary">local_fire_department</span><span class="font-hud-counter text-hud-counter text-on-secondary-fixed">5d</span></div></div><div class="flex items-center gap-space-xs shrink-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_2px_6px_rgba(185,54,80,0.3)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full min-h-screen px-margin pt-16 pb-28 bg-surface" style="font-family: &quot;Comic Sans MS&quot;, &quot;Comic Sans&quot;, cursive, sans-serif !important;"><div class="flex flex-col w-full space-y-space-lg">
+<!-- Interactive Teto Bakery Guide Greeting -->
+<div class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_18px_rgba(113,53,45,0.08)] flex items-start gap-space-md overflow-hidden">
+<!-- Warm dough decorative background glow -->
+<div class="absolute -right-8 -top-8 w-28 h-28 rounded-full bg-secondary-fixed/50 blur-2xl pointer-events-none"></div>
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-full overflow-hidden shadow-[0_3px_10px_rgba(185,54,80,0.25)] bg-surface-container">
+<img alt="Cute doodle of Kasane Teto munching on a French baguette" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuPSVWukwCX1xDDjlTrP4qiPBYK4eBrqqRDmv_ywy8NwcFV_4W8Zs6-vDzBXOglTKybU36MXJWyZHoerinQb42GQpUrC8ObgdmXUeO5t1QFz7E3jBosd1MrhYQibqVVl7P2DTM4ZNTp05pmT2He7D0pExySe4XImE4-12qtdyaBnmmP-0bsA6zIvfOFRa9qz6F_lpo7BNEgMXnNBbDxKglqTPANLiMebk8EwubOraKZFvuXe_OaRvl">
+</div>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 bg-primary rounded-full flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 pr-1">
+<div class="flex items-center justify-between mb-0.5">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Chef Teto • Oven Master</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high px-2 py-0.5 rounded-full">Ready to Knead</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-snug">
+        "Pick your focus duration! Remember: if you abandon the oven early, your precious baguette <span class="font-label-md text-primary">burns to charcoal!</span>"
+      </p>
+</div>
+</div>
+<!-- Baking Session Selector Cards -->
+<div class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Select Pastry &amp; Time</h2>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Teto's Recipe Oven</span>
+</div>
+<div class="grid grid-cols-1 gap-2.5" id="preset-container">
+<!-- Preset 1: 25 Min -->
+<button class="preset-card w-full text-left bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-xl p-space-md shadow-[0_2px_10px_rgba(113,53,45,0.05)] flex items-center justify-between group" data-coins="15" data-duration="25" data-title="Petit Baguette" data-xp="25" onclick="selectPreset(this, 25, 25, 15, 'Petit Baguette')" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-2xl shrink-0 group-[.active]:bg-primary group-[.active]:text-on-primary transition-colors">
+            🥖
+          </div>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">25 min</span>
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-full">Standard</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Petit Baguette • Quick Sprint</p>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0 pl-2">
+<span class="font-label-md text-label-md text-primary font-bold">+25 XP</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-1">
+<span>🪙 15</span>
+</span>
+</div>
+</button>
+<!-- Preset 2: 45 Min (Active by default) -->
+<button class="preset-card active w-full text-left bg-surface-container-high rounded-xl p-space-md shadow-[0_4px_14px_rgba(113,53,45,0.12)] flex items-center justify-between group" data-coins="35" data-duration="45" data-title="Classic Parisienne" data-xp="50" onclick="selectPreset(this, 45, 50, 35, 'Classic Parisienne')" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-xl bg-primary text-on-primary flex items-center justify-center text-2xl shrink-0 transition-colors">
+            🥐
+          </div>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">45 min</span>
+<span class="font-label-sm text-label-sm bg-primary-container text-on-primary px-2 py-0.5 rounded-full">Chef's Pick</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Classic Parisienne • Deep Study</p>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0 pl-2">
+<span class="font-label-md text-label-md text-primary font-bold">+50 XP</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-1">
+<span>🪙 35</span>
+</span>
+</div>
+</button>
+<!-- Preset 3: 60 Min -->
+<button class="preset-card w-full text-left bg-surface-container-lowest hover:bg-surface-container-low transition-all duration-200 rounded-xl p-space-md shadow-[0_2px_10px_rgba(113,53,45,0.05)] flex items-center justify-between group" data-coins="60" data-duration="60" data-title="Giant Artisan Loaf" data-xp="80" onclick="selectPreset(this, 60, 80, 60, 'Giant Artisan Loaf')" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-2xl shrink-0 group-[.active]:bg-primary group-[.active]:text-on-primary transition-colors">
+            🍞
+          </div>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">60 min</span>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded-full">Master</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Giant Artisan Loaf • Maximum Focus</p>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0 pl-2">
+<span class="font-label-md text-label-md text-primary font-bold">+80 XP</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-1">
+<span>🪙 60</span>
+</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Custom Duration Dial Slider Module -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_14px_rgba(113,53,45,0.06)] flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">tune</span>
+<span class="font-label-lg text-label-lg text-on-surface">Custom Proofing Time</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container px-2.5 py-1 rounded-full">
+<span class="font-hud-counter text-hud-counter text-primary" id="custom-display-val">45</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">mins</span>
+</div>
+</div>
+<!-- Range input styled cleanly with mobile touch ergonomics -->
+<div class="px-1 py-2">
+<input class="w-full h-2.5 bg-surface-container-high rounded-full appearance-none cursor-pointer accent-primary focus:outline-none" id="custom-range" max="120" min="15" oninput="handleCustomSlider(this.value)" step="5" type="range" value="45">
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm mt-1.5 px-0.5">
+<span>15m (Snack)</span>
+<span>60m (Bake)</span>
+<span>120m (Feast)</span>
+</div>
+</div>
+</div>
+<!-- Subject / Session Label Selector -->
+<div class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-label-lg text-label-lg text-on-surface">Study Flavor &amp; Topic</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Earn flavor badges</span>
+</div>
+<!-- Horizontal scrollable chips for mobile ergonomics -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1.5 no-scrollbar -mx-margin px-margin">
+<button class="subject-chip shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-primary text-on-primary shadow-sm font-label-md text-label-md transition-all duration-150" onclick="selectSubject(this, 'Japanese Language')" type="button">
+<span>📚</span>
+<span>Japanese</span>
+</button>
+<button class="subject-chip shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface shadow-[0_2px_8px_rgba(113,53,45,0.06)] font-label-md text-label-md transition-all duration-150" onclick="selectSubject(this, 'Software Engineering')" type="button">
+<span>💻</span>
+<span>Software Eng</span>
+</button>
+<button class="subject-chip shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface shadow-[0_2px_8px_rgba(113,53,45,0.06)] font-label-md text-label-md transition-all duration-150" onclick="selectSubject(this, 'Math &amp; Logic')" type="button">
+<span>📐</span>
+<span>Math &amp; Logic</span>
+</button>
+<button class="subject-chip shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface shadow-[0_2px_8px_rgba(113,53,45,0.06)] font-label-md text-label-md transition-all duration-150" onclick="selectSubject(this, 'Illustration &amp; Art')" type="button">
+<span>🎨</span>
+<span>Art &amp; Manga</span>
+</button>
+<button class="subject-chip shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface shadow-[0_2px_8px_rgba(113,53,45,0.06)] font-label-md text-label-md transition-all duration-150" onclick="selectSubject(this, 'Reading')" type="button">
+<span>☕</span>
+<span>Reading</span>
+</button>
+</div>
+</div>
+<!-- Break Settings Toggle -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_2px_10px_rgba(113,53,45,0.06)] flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">local_cafe</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">5-Min Tea &amp; Croissant Break</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rest dough &amp; sip matcha between cycles</p>
+</div>
+</div>
+<!-- Biscuit Style Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="break-toggle" type="checkbox">
+<div class="w-12 h-7 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-6 after:w-6 after:transition-all after:shadow-sm peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- High-Stakes Penalty Warning Banner -->
+<div class="bg-surface-container-high rounded-xl p-space-md shadow-[0_2px_8px_rgba(113,53,45,0.08)] flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-error text-on-error flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<h4 class="font-label-md text-label-md text-error uppercase font-bold tracking-wide">High-Stakes Burn Warning</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+        Abandoning the session or switching to distraction apps beyond the <span class="text-on-surface font-semibold">30-second grace window</span> will scorch your loaf black and deduct <span class="text-error font-bold">-15 XP</span>!
+      </p>
+</div>
+</div>
+<!-- Expected Bounty Yield Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_rgba(113,53,45,0.08)]">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">workspace_premium</span>
+        Expected Oven Bounty
+      </span>
+<span class="font-label-sm text-label-sm text-primary font-bold" id="bounty-loaf-name">Classic Parisienne</span>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center">
+<div class="bg-surface-container rounded-lg p-2 flex flex-col items-center justify-center">
+<span class="text-[18px] leading-none mb-1">🪙</span>
+<span class="font-hud-counter text-hud-counter text-secondary" id="bounty-coins">+35</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Baguette Coins</span>
+</div>
+<div class="bg-surface-container rounded-lg p-2 flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-[20px] text-primary mb-0.5">star</span>
+<span class="font-hud-counter text-hud-counter text-primary" id="bounty-xp">+50</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Baker XP</span>
+</div>
+<div class="bg-secondary-fixed rounded-lg p-2 flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-[20px] text-on-secondary-fixed mb-0.5">shield</span>
+<span class="font-hud-counter text-hud-counter text-on-secondary-fixed">Streak</span>
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant">Protected</span>
+</div>
+</div>
+</div>
+<!-- Big Tactile Action CTA Button -->
+<div class="pt-1 pb-2">
+<button class="w-full bg-primary-container text-on-primary py-4 px-6 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_6px_20px_rgba(185,54,80,0.35)] active:translate-y-1 transition-all duration-150" id="ignite-button" onclick="igniteOven()" type="button">
+<span class="material-symbols-outlined text-[22px]">local_fire_department</span>
+<span class="tracking-wide">IGNITE OVEN &amp; BEGIN STUDY</span>
+</button>
+<p class="text-center font-body-sm text-body-sm text-on-surface-variant mt-2">
+      Dough is set at 200°C • Lofi steam beats stand by
+    </p>
+</div>
+</div>
+<script>
+  let currentDuration = 45;
+  let currentXP = 50;
+  let currentCoins = 35;
+  let currentLoaf = "Classic Parisienne";
+
+  function selectPreset(btn, duration, xp, coins, name) {
+    document.querySelectorAll('.preset-card').forEach(card => {
+      card.classList.remove('active', 'bg-surface-container-high', 'shadow-[0_4px_14px_rgba(113,53,45,0.12)]');
+      card.classList.add('bg-surface-container-lowest', 'shadow-[0_2px_10px_rgba(113,53,45,0.05)]');
+      const icon = card.querySelector('div > div:first-child');
+      if (icon) {
+        icon.classList.remove('bg-primary', 'text-on-primary');
+        icon.classList.add('bg-surface-container-high');
+      }
+    });
+
+    btn.classList.add('active', 'bg-surface-container-high', 'shadow-[0_4px_14px_rgba(113,53,45,0.12)]');
+    btn.classList.remove('bg-surface-container-lowest');
+    const icon = btn.querySelector('div > div:first-child');
+    if (icon) {
+      icon.classList.add('bg-primary', 'text-on-primary');
+      icon.classList.remove('bg-surface-container-high');
+    }
+
+    currentDuration = duration;
+    currentXP = xp;
+    currentCoins = coins;
+    currentLoaf = name;
+
+    const rangeInput = document.getElementById('custom-range');
+    if (rangeInput) rangeInput.value = duration;
+    const valDisplay = document.getElementById('custom-display-val');
+    if (valDisplay) valDisplay.innerText = duration;
+
+    updateBountyDisplay();
+  }
+
+  function handleCustomSlider(val) {
+    currentDuration = parseInt(val, 10);
+    const valDisplay = document.getElementById('custom-display-val');
+    if (valDisplay) valDisplay.innerText = currentDuration;
+
+    // Remove active style from presets
+    document.querySelectorAll('.preset-card').forEach(card => {
+      card.classList.remove('active', 'bg-surface-container-high');
+      card.classList.add('bg-surface-container-lowest');
+      const icon = card.querySelector('div > div:first-child');
+      if (icon) {
+        icon.classList.remove('bg-primary', 'text-on-primary');
+        icon.classList.add('bg-surface-container-high');
+      }
+    });
+
+    // Approximate scaling
+    currentXP = Math.round(currentDuration * 1.15);
+    currentCoins = Math.round(currentDuration * 0.8);
+    currentLoaf = currentDuration >= 60 ? "Custom Grand Loaf" : (currentDuration >= 35 ? "Artisan Batch" : "Quick Croissant");
+
+    updateBountyDisplay();
+  }
+
+  function updateBountyDisplay() {
+    const xpEl = document.getElementById('bounty-xp');
+    const coinsEl = document.getElementById('bounty-coins');
+    const loafEl = document.getElementById('bounty-loaf-name');
+
+    if (xpEl) xpEl.innerText = '+' + currentXP;
+    if (coinsEl) coinsEl.innerText = '+' + currentCoins;
+    if (loafEl) loafEl.innerText = currentLoaf;
+  }
+
+  function selectSubject(btn, subject) {
+    document.querySelectorAll('.subject-chip').forEach(chip => {
+      chip.classList.remove('bg-primary', 'text-on-primary');
+      chip.classList.add('bg-surface-container-lowest', 'text-on-surface');
+    });
+    btn.classList.add('bg-primary', 'text-on-primary');
+    btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+  }
+
+  function igniteOven() {
+    const btn = document.getElementById('ignite-button');
+    if (!btn) return;
+    btn.innerHTML = `
+      <span class="material-symbols-outlined text-[22px] animate-spin">sync</span>
+      <span>PREHEATING OVEN & LOCKING BREAD...</span>
+    `;
+    btn.classList.add('opacity-90');
+    setTimeout(() => {
+      btn.innerHTML = `
+        <span class="material-symbols-outlined text-[22px]">done_all</span>
+        <span>OVEN LIT! BREAD IS BAKING...</span>
+      `;
+    }, 700);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none" data-active-classes="bg-primary text-on-primary shadow-[0_4px_12px_rgba(185,54,80,0.35)]"><div class="px-margin pb-3 w-full max-w-md mx-auto pointer-events-auto"><div class="bg-surface-container-lowest/95 backdrop-blur-xl rounded-full p-1.5 shadow-[0_8px_28px_rgba(113,53,45,0.12)] flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="bakery" href="#"><span class="material-symbols-outlined text-[20px]">storefront</span><span class="font-label-sm text-label-sm">Bakery</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full transition-all duration-200 bg-primary text-on-primary shadow-[0_4px_12px_rgba(185,54,80,0.35)]" data-path="study-timer" href="#"><span class="material-symbols-outlined text-[20px]">timer</span><span class="font-label-sm text-label-sm">Study Timer</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="recipes" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span class="font-label-sm text-label-sm">Recipes</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="records" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span><span class="font-label-sm text-label-sm">Records</span></a></div></div></nav>
+
+
+
+<script src="navigation.js"></script></body></html>

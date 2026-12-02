@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#ffdfe1", "on-surface": "#201b15", "on-error": "#ffffff", "surface-container-highest": "#ede0d7", "background": "#fff8f4", "surface-container": "#f8ece2", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "surface-container-low": "#fef1e7", "surface-tint": "#ad2d48", "on-surface-variant": "#584143", "on-primary-fixed-variant": "#8c1132", "error": "#ba1a1a", "secondary-container": "#fda99c", "on-tertiary-container": "#ffe0d2", "on-primary-fixed": "#400010", "tertiary-fixed-dim": "#ffb68f", "tertiary-container": "#945836", "on-secondary-container": "#783b33", "secondary-fixed": "#ffdad5", "outline-variant": "#dfbfc1", "primary-container": "#b93650", "primary": "#981c3a", "surface": "#fff8f4", "on-tertiary-fixed": "#331200", "on-primary": "#ffffff", "tertiary-fixed": "#ffdbca", "secondary": "#8e4c43", "primary-fixed-dim": "#ffb2ba", "on-error-container": "#93000a", "tertiary": "#774121", "secondary-fixed-dim": "#ffb4a9", "on-secondary-fixed-variant": "#71352d", "inverse-on-surface": "#fbeee5", "surface-container-high": "#f3e6dc", "surface-bright": "#fff8f4", "error-container": "#ffdad6", "on-background": "#201b15", "inverse-primary": "#ffb2ba", "surface-dim": "#e4d8ce", "on-secondary-fixed": "#390b07", "inverse-surface": "#362f29", "surface-variant": "#ede0d7", "on-tertiary": "#ffffff", "primary-fixed": "#ffd9dc", "outline": "#8b7072", "on-tertiary-fixed-variant": "#6d3919" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "gutter": "0.75rem", "space-md": "0.875rem", "space-sm": "0.5rem", "margin": "1rem", "space-lg": "1.25rem", "space-xl": "1.75rem" }, fontFamily: { "headline-md": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "hud-counter": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"] }, fontSize: { "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "hud-counter": ["15px", { "lineHeight": "18px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col" style="font-family: &quot;Comic Sans MS&quot;, &quot;Comic Sans&quot;, cursive, sans-serif;"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_16px_rgba(113,53,45,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest shadow-[0_2px_8px_rgba(113,53,45,0.06)] shrink-0"><span class="flex items-center justify-center w-5 h-5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">Lv</span><span class="font-hud-counter text-hud-counter text-on-surface">7</span></div><div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest shadow-[0_2px_8px_rgba(113,53,45,0.06)] shrink-0"><span class="text-[15px] leading-none">🥖</span><span class="font-hud-counter text-hud-counter text-secondary">1,420</span></div><div class="flex items-center gap-1 px-space-sm py-1 rounded-full bg-secondary-fixed shadow-[0_2px_8px_rgba(113,53,45,0.06)] shrink-0"><span class="material-symbols-outlined text-[16px] text-primary">local_fire_department</span><span class="font-hud-counter text-hud-counter text-on-secondary-fixed">5d</span></div></div><div class="flex items-center gap-space-xs shrink-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_2px_6px_rgba(185,54,80,0.3)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full min-h-screen px-margin pt-16 pb-28 bg-surface" style="font-family: &quot;Comic Sans MS&quot;, &quot;Comic Sans&quot;, cursive, sans-serif;"><div class="flex flex-col w-full pb-8">
+<!-- Mode Switcher Pill -->
+<div class="flex items-center justify-center p-space-xs bg-surface-container rounded-full max-w-xs mx-auto mb-space-lg shadow-sm">
+<button class="flex-1 py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all duration-300 bg-primary text-on-primary shadow-sm flex items-center justify-center gap-1.5" id="tab-success-btn" onclick="switchState('success')">
+<span class="material-symbols-outlined text-[16px]">celebration</span>
+<span>Success (45m)</span>
+</button>
+<button class="flex-1 py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5" id="tab-fail-btn" onclick="switchState('fail')">
+<span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+<span>Burnt Fail View</span>
+</button>
+</div>
+<!-- VIEW 1: SUCCESS STATE (Active by default) -->
+<div class="flex flex-col gap-space-lg transition-all duration-300" id="state-success">
+<!-- Hero Illustration & Teto Praise Card -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-[0_4px_16px_rgba(113,53,45,0.08)] flex flex-col items-center text-center">
+<!-- Glow ambient backdrop -->
+<div class="absolute -top-12 -right-12 w-44 h-44 rounded-full bg-secondary-fixed opacity-40 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -left-10 w-36 h-36 rounded-full bg-primary-fixed opacity-30 blur-xl pointer-events-none"></div>
+<!-- Badge -->
+<div class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm mb-space-sm z-10 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">arrow_back_ios_new</span>
+<span>BAKE SUCCESSFUL!</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-xs z-10">
+        Golden Brioche Perfection ✨
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-space-md z-10">
+        Kasane Teto holds your crispy, steaming masterpiece high! That focus was legendary!
+      </p>
+<!-- Visual Stage with Character / Bread Illustration -->
+<div class="relative w-full h-56 rounded-xl overflow-hidden mb-space-md bg-surface-container-low flex items-center justify-center shadow-inner"><img class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpUpHScGY5nZV_TOuw3DLO_FP7Jecl8I1pbY1hMNhvFP6HACikaWA-QQww7a0O6oHOeWs8-cE_mAuUoMJBkoV-w-W4F_t6luXWc7KXwurlY3N8Pod6mevvqygjcuEZhi3pLFzu0qGRfQeT_3ftM7tbeZcfC3UGw6_FQaiewUnSuyYE5xCBrnUizRaz7lZxlRaf_3iubNhIQiVCHmT7rZyJgK1HOYSTPC1XkGMssW3p4JKkT-AQl5gd" alt="Kasane Teto lovingly hugging a freshly baked baguette"><div class="absolute bottom-2.5 right-2.5 px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center gap-1 shadow-sm z-10"><span class="material-symbols-outlined text-[14px] text-tertiary">bakery_dining</span><span class="font-label-sm text-label-sm text-on-surface font-semibold">Crust Score: 100/100</span></div></div>
+<!-- Quick Metrics Ribbon -->
+<div class="w-full grid grid-cols-3 gap-gutter z-10">
+<div class="flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Focus Time</span>
+<span class="font-hud-counter text-hud-counter text-primary mt-0.5">45m 00s</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Attention</span>
+<span class="font-hud-counter text-hud-counter text-secondary mt-0.5">100% Crisp</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Oven Heat</span>
+<span class="font-hud-counter text-hud-counter text-tertiary mt-0.5">220°C Ideal</span>
+</div>
+</div>
+</div>
+<!-- Gamified Loot & Rewards Card -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-[0_4px_14px_rgba(113,53,45,0.07)] flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">workspace_premium</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Reward Loot Basket</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container-low px-2 py-0.5 rounded-full font-bold">+3 Rewards</span>
+</div>
+<!-- XP Bar Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="flex items-center justify-center w-6 h-6 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm">Lv</span>
+<span class="font-label-lg text-label-lg text-on-surface">Level 7 Apprentice Baker</span>
+</div>
+<span class="font-hud-counter text-hud-counter text-primary">+50 XP</span>
+</div>
+<!-- Progress Bar Track -->
+<div class="w-full h-3 rounded-full bg-surface-container-highest overflow-hidden relative">
+<div class="h-full rounded-full bg-primary-container transition-all duration-1000 ease-out" style="width: 83%;"></div>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<span>500 XP</span>
+<span>Next Lv: 600 XP (100 remaining)</span>
+</div>
+</div>
+<!-- Reward Tokens Row -->
+<div class="grid grid-cols-2 gap-gutter">
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-[20px] shadow-sm">
+            🥖
+          </div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Baguette Coins</span>
+<span class="font-hud-counter text-hud-counter text-secondary">+35 Earned</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-primary">local_fire_department</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Study Streak</span>
+<span class="font-hud-counter text-hud-counter text-on-secondary-fixed-variant">6 Days Active!</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Primary Depress Buttons -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<button class="w-full py-3.5 px-space-lg rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-[0_4px_12px_rgba(185,54,80,0.3)] border-b-4 border-on-secondary-fixed-variant active:translate-y-0.5 active:border-b-2 flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+<span>Claim to Bakery Pantry</span>
+</button>
+<button class="w-full py-3.5 px-space-lg rounded-xl bg-surface-container text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container-high flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[20px] text-secondary">play_arrow</span>
+<span>Start Next Session (25m)</span>
+</button>
+</div>
+</div>
+<!-- VIEW 2: FAILURE / BURNT BREAD STATE (Comparison state) -->
+<div class="hidden flex flex-col gap-space-lg transition-all duration-300" id="state-fail">
+<!-- Disappointed Teto Card -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-[0_4px_16px_rgba(113,53,45,0.08)] flex flex-col items-center text-center">
+<!-- Glow ambient warning backdrop -->
+<div class="absolute -top-12 -left-12 w-48 h-48 rounded-full bg-error-container opacity-50 blur-2xl pointer-events-none"></div>
+<!-- Warning Pill -->
+<div class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm mb-space-sm z-10 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-error" style="font-variation-settings: 'FILL' 1;">warning</span>
+<span>ABANDONED BATCH!</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-error tracking-tight mb-space-xs z-10">
+        Oh No! The Loaf is Burnt... 💔
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-space-md z-10">
+        You left the study oven unattended at 14m 12s. Teto is deeply crestfallen over the wasted dough!
+      </p>
+<!-- Visual Stage with Sulking/Biting Bread Character Image -->
+<div class="relative w-full h-56 rounded-xl overflow-hidden mb-space-md bg-surface-container-highest flex items-center justify-center shadow-inner">
+<img class="w-full h-full object-cover object-center" data-alt="Anime anime-style illustration of Kasane Teto with messy drill pigtails and intense expressive red eyes holding a whole charred, smoky baguette horizontally in her mouth with a dramatic sulking, pouty annoyed expression. Burnt crumbs fall, light smoke wisps rise against a moody dim bakery background with warm ember sparks and muted tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrtZc2R5CslzVUkk76Glvix-ZKohLlaAO27CtXeimVeZt5gvR9d3TbhiVl8izpGQoVxRCB_K8SbvRJGPeuACGhI0Yp5bkTPV2wbQ-UqA51kp6TTJRSqwFkCduH9yc0AajOZe1qjftCiT6yp-eewfbTPuigRgNFtERanHodtDn4xT6EewUlXrpPJeRAf98vgq-ueiKflG0h3ozJoY8rKPL9iQ9m4VH7cDmnXyQBkjY09-ZcUnsD9xf_">
+<!-- Status stamp -->
+<div class="absolute bottom-2.5 right-2.5 px-space-sm py-1 rounded-full bg-inverse-surface/85 backdrop-blur-md flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-error-container">smoke_free</span>
+<span class="font-label-sm text-label-sm text-inverse-on-surface font-semibold">Crust: Pitch Black (0%)</span>
+</div>
+</div>
+<!-- Stats on Abandon -->
+<div class="w-full grid grid-cols-2 gap-gutter z-10">
+<div class="flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Time Before Exit</span>
+<span class="font-hud-counter text-hud-counter text-error mt-0.5">14m 12s / 45m</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dough Lost</span>
+<span class="font-hud-counter text-hud-counter text-on-surface mt-0.5">1 Sourdough Batch</span>
+</div>
+</div>
+</div>
+<!-- Penalty Breakdown Card -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-[0_4px_14px_rgba(113,53,45,0.07)] flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[22px]">heart_broken</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Bakery Penalties</h2>
+</div>
+<span class="font-label-sm text-label-sm text-error bg-error-container px-2 py-0.5 rounded-full font-bold">Stakes Applied</span>
+</div>
+<!-- Penalty List Items -->
+<div class="flex flex-col gap-2">
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-error text-[20px]">trending_down</span>
+<span class="font-body-md text-body-md text-on-surface">Dough Experience Loss</span>
+</div>
+<span class="font-hud-counter text-hud-counter text-error font-bold">-15 XP</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">ac_unit</span>
+<span class="font-body-md text-body-md text-on-surface">Streak Safeguard</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-semibold">Streak Frozen (5d)</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-tertiary text-[20px]">menu_book</span>
+<span class="font-body-md text-body-md text-on-surface">Chronicle Record</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">+1 Burnt Loaf Logged</span>
+</div>
+</div>
+<!-- Comforting Note from Teto -->
+<div class="p-space-md rounded-xl bg-surface-container flex items-start gap-3">
+<span class="text-[24px] leading-none shrink-0 mt-0.5">🥖</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary font-bold">Teto's Pep Talk</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            "Even master bakers char a crust now and then! Take a 3-minute breather, drink water, and let's preheat the oven together again!"
+          </p>
+</div>
+</div>
+</div>
+<!-- Fail Action Buttons -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<button class="w-full py-3.5 px-space-lg rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-[0_4px_12px_rgba(185,54,80,0.3)] border-b-4 border-on-secondary-fixed-variant active:translate-y-0.5 active:border-b-2 flex items-center justify-center gap-2 transition-all" onclick="switchState('success')">
+<span class="material-symbols-outlined text-[20px]">replay</span>
+<span>Redeem with Fresh Session</span>
+</button>
+<button class="w-full py-3.5 px-space-lg rounded-xl bg-surface-container text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container-high flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[20px] text-tertiary">menu_book</span>
+<span>View Burnt Loaf Hall of Fame</span>
+</button>
+</div>
+</div>
+<!-- Interactive script for switching state preview tabs -->
+<script>
+    function switchState(state) {
+      const successView = document.getElementById('state-success');
+      const failView = document.getElementById('state-fail');
+      const successBtn = document.getElementById('tab-success-btn');
+      const failBtn = document.getElementById('tab-fail-btn');
+
+      if (state === 'success') {
+        successView.classList.remove('hidden');
+        failView.classList.add('hidden');
+
+        successBtn.className = "flex-1 py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all duration-300 bg-primary text-on-primary shadow-sm flex items-center justify-center gap-1.5";
+        failBtn.className = "flex-1 py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5";
+      } else {
+        successView.classList.add('hidden');
+        failView.classList.remove('hidden');
+
+        failBtn.className = "flex-1 py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all duration-300 bg-error text-on-error shadow-sm flex items-center justify-center gap-1.5";
+        successBtn.className = "flex-1 py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5";
+      }
+    }
+  </script>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none" data-active-classes="bg-primary text-on-primary shadow-[0_4px_12px_rgba(185,54,80,0.35)]"><div class="px-margin pb-3 w-full max-w-md mx-auto pointer-events-auto"><div class="bg-surface-container-lowest/95 backdrop-blur-xl rounded-full p-1.5 shadow-[0_8px_28px_rgba(113,53,45,0.12)] flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="bakery" href="#"><span class="material-symbols-outlined text-[20px]">storefront</span><span class="font-label-sm text-label-sm">Bakery</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="study-timer" href="#"><span class="material-symbols-outlined text-[20px]">timer</span><span class="font-label-sm text-label-sm">Study Timer</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="recipes" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span class="font-label-sm text-label-sm">Recipes</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[64px] h-12 rounded-full transition-all duration-200 bg-primary text-on-primary shadow-[0_4px_12px_rgba(185,54,80,0.35)]" data-path="records" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span><span class="font-label-sm text-label-sm">Records</span></a></div></div></nav>
+
+
+
+
+
+<script src="navigation.js"></script></body></html>
